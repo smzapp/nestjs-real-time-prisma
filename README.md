@@ -20,3 +20,9 @@ $ npx prisma generate
 `DATABASE_URL="postgresql://postgres:root@localhost:5432/chatdb"`
 
 Postgresql > ** pgAdmin**
+
+
+### Screenshots
+
+https://i.imgur.com/r7y8omZ.png 
+https://i.imgur.com/mOvll48.png

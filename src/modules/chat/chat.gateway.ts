@@ -26,6 +26,6 @@ export class ChatGateway {
         });
 
         // send to all
-        this.server.emit('message', `Replied: ${createMessageDto.content}`);
+        this.server.emit('message', message);
     }
 }
